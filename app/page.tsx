@@ -25,20 +25,30 @@ export default function HomePage() {
           />
           <div className="absolute inset-0 bg-gradient-to-br from-forest-900/90 via-forest-800/80 to-moss-900/90"></div>
         </div>
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32 lg:py-40">
-          <div className="max-w-4xl mx-auto text-center space-y-8">
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold leading-tight tracking-tight">
-              <span className="bg-gradient-to-r from-moss-300 via-white to-cream-200 bg-clip-text text-transparent drop-shadow-lg">
-                TMC Service
-              </span>
-            </h1>
-            <p className="text-xl md:text-2xl text-moss-100 leading-relaxed font-medium">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16 lg:py-20">
+          <div className="max-w-4xl mx-auto text-center space-y-6">
+            <div className="flex flex-col items-center">
+              <div className="relative group mb-4">
+                <div className="absolute inset-0 bg-gradient-to-r from-moss-400 via-cream-300 to-moss-400 rounded-full blur-3xl opacity-40 group-hover:opacity-60 transition-opacity duration-700 animate-pulse"></div>
+                <div className="absolute inset-0 bg-gradient-to-br from-forest-600/20 to-moss-600/20 rounded-full blur-xl"></div>
+                <div className="relative w-40 h-40 md:w-52 md:h-52 lg:w-64 lg:h-64">
+                  <Image
+                    src="/logo.png"
+                    alt="TMC Service"
+                    fill
+                    className="object-contain drop-shadow-[0_0_40px_rgba(255,255,255,0.3)] group-hover:scale-110 transition-all duration-700"
+                    priority
+                  />
+                </div>
+              </div>
+            </div>
+            <p className="text-lg md:text-xl text-moss-100 leading-relaxed font-medium">
               <span className="text-moss-300 font-bold">Du sol à la cime</span>, nous transformons vos espaces extérieurs
             </p>
-            <p className="text-lg text-moss-200 max-w-2xl mx-auto">
+            <p className="text-base md:text-lg text-moss-200 max-w-2xl mx-auto">
               Élagage, abattage, création paysagère et entretien de jardins. Des années d'expertise à votre service en Ile de France et dans les Yvelines.
             </p>
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
               <Button href="/contact" variant="secondary" size="lg">
                 Demander un devis gratuit
               </Button>
@@ -50,7 +60,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="py-4 bg-forest-700">
+      <section className="py-3 bg-forest-700">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-wrap items-center justify-center gap-6 md:gap-8 text-white text-sm md:text-base">
             {siteConfig.features.map((feature, index) => (
@@ -280,7 +290,7 @@ export default function HomePage() {
             Prêt à démarrer votre projet ?
           </h2>
           <p className="text-xl md:text-2xl text-moss-100 mb-10 leading-relaxed">
-            Demandez votre devis gratuit dès maintenant. Intervention rapide dans tout le 78.
+            Demandez votre devis gratuit dès maintenant !
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-5">
             <Button href="/contact" variant="secondary" size="lg">
