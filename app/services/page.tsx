@@ -48,19 +48,6 @@ const servicesDetails = [
       "Pavés et dallages",
       "Clôtures et portails"
     ]
-  },
-  {
-    icon: HardHat,
-    title: "Terrassement & VRD",
-    description: "Voirie, réseaux et préparation de terrain",
-    details: "TMC Service réalise tous vos travaux de terrassement et VRD (Voirie et Réseaux Divers), en neuf comme en rénovation. Nous intervenons pour préparer votre terrain dans les meilleures conditions avant tout projet de construction ou d’aménagement extérieur. Grâce à notre matériel professionnel et à notre expertise technique, nous garantissons un travail précis, durable et conforme aux exigences du terrain.",
-    image: "https://images.pexels.com/photos/33404224/pexels-photo-33404224.jpeg",
-    prestations: [
-      "Terrassement général",
-      "Préparation de plateforme et mise à niveau",
-      "Décaissement et nivellement du sol",
-      "Tranchées pour réseaux"
-    ]
   }
 ];
 

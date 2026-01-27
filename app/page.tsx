@@ -83,7 +83,7 @@ export default function HomePage() {
               Une gamme complète pour tous vos besoins en espaces verts
             </p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
             <div className="group relative overflow-hidden rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-500">
               <div className="aspect-[3/2] md:aspect-[4/3] relative">
                 <Image
@@ -140,26 +140,6 @@ export default function HomePage() {
                   <h3 className="text-lg md:text-2xl font-bold">Création Paysagère</h3>
                 </div>
                 <p className="text-moss-100 text-sm md:text-lg mb-3 md:mb-4 line-clamp-2 md:line-clamp-none">Terrasses, allées et aménagements sur-mesure</p>
-                <Button href="/services" variant="outline" size="sm">En savoir plus</Button>
-              </div>
-            </div>
-
-            <div className="group relative overflow-hidden rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-500">
-              <div className="aspect-[3/2] md:aspect-[4/3] relative">
-                <Image
-                  src="https://images.pexels.com/photos/33404224/pexels-photo-33404224.jpeg"
-                  alt="Terrassement et VRD"
-                  fill
-                  className="object-cover group-hover:scale-110 transition-transform duration-700"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-forest-900/95 via-forest-900/60 to-transparent"></div>
-              </div>
-              <div className="absolute bottom-0 left-0 right-0 p-5 md:p-8 text-white">
-                <div className="flex items-center gap-2 md:gap-3 mb-2 md:mb-3">
-                  <Construction className="w-7 h-7 md:w-8 md:h-8 text-moss-400" />
-                  <h3 className="text-lg md:text-2xl font-bold">Terrassement & VRD</h3>
-                </div>
-                <p className="text-moss-100 text-sm md:text-lg mb-3 md:mb-4 line-clamp-2 md:line-clamp-none">Préparation de terrain pour vos projets</p>
                 <Button href="/services" variant="outline" size="sm">En savoir plus</Button>
               </div>
             </div>
