@@ -76,14 +76,6 @@ export function LocalBusinessJsonLd() {
             name: 'Création paysagère',
             description: 'Aménagement paysager, terrasses et allées'
           }
-        },
-        {
-          '@type': 'Offer',
-          itemOffered: {
-            '@type': 'Service',
-            name: 'Terrassement et VRD',
-            description: 'Travaux de terrassement et voirie réseaux divers'
-          }
         }
       ]
     }

@@ -46,7 +46,7 @@ export default function HomePage() {
               <span className="text-moss-300 font-bold">Du sol à la cime</span>, nous transformons vos espaces extérieurs
             </p>
             <p className="text-base md:text-lg text-moss-200 max-w-2xl mx-auto">
-              Élagage, abattage, création paysagère et entretien de jardins. Des années d'expertise à votre service en Ile de France et dans les Yvelines.
+              Élagage, abattage, création paysagère et entretien de jardins. Des années d’expertise à votre service en Ile de France et dans les Yvelines.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
               <Button href="/contact" variant="secondary" size="lg">
@@ -99,7 +99,7 @@ export default function HomePage() {
                   <TreePine className="w-7 h-7 md:w-8 md:h-8 text-moss-400" />
                   <h3 className="text-lg md:text-2xl font-bold">Élagage & Abattage</h3>
                 </div>
-                <p className="text-moss-100 text-sm md:text-lg mb-3 md:mb-4 line-clamp-2 md:line-clamp-none">Taille et abattage d'arbres en toute sécurité</p>
+                <p className="text-moss-100 text-sm md:text-lg mb-3 md:mb-4 line-clamp-2 md:line-clamp-none">Taille et abattage d’arbres en toute sécurité</p>
                 <Button href="/services" variant="outline" size="sm">En savoir plus</Button>
               </div>
             </div>
@@ -119,7 +119,7 @@ export default function HomePage() {
                   <Sprout className="w-7 h-7 md:w-8 md:h-8 text-moss-400" />
                   <h3 className="text-lg md:text-2xl font-bold">Entretien de Jardins</h3>
                 </div>
-                <p className="text-moss-100 text-sm md:text-lg mb-3 md:mb-4 line-clamp-2 md:line-clamp-none">Un jardin impeccable toute l'année</p>
+                <p className="text-moss-100 text-sm md:text-lg mb-3 md:mb-4 line-clamp-2 md:line-clamp-none">Un jardin impeccable toute l’année</p>
                 <Button href="/services" variant="outline" size="sm">En savoir plus</Button>
               </div>
             </div>
@@ -153,7 +153,7 @@ export default function HomePage() {
             <h2 className="text-3xl md:text-5xl font-bold text-forest-900 mb-4 md:mb-6">
               Pourquoi choisir TMC Service ?
             </h2>
-            <p className="text-lg md:text-xl text-forest-700">L'excellence au service de vos espaces verts</p>
+            <p className="text-lg md:text-xl text-forest-700">L’excellence au service de vos espaces verts</p>
           </div>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-8">
             <div className="bg-white rounded-xl md:rounded-2xl p-4 md:p-8 shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
@@ -175,7 +175,7 @@ export default function HomePage() {
                 Expertise
               </h3>
               <p className="text-sm md:text-base text-forest-700 text-center leading-relaxed">
-                Plus de 15 ans d'expérience dans les espaces verts
+                Plus de 15 ans d’expérience dans les espaces verts
               </p>
             </div>
             <div className="bg-white rounded-xl md:rounded-2xl p-4 md:p-8 shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
@@ -186,7 +186,7 @@ export default function HomePage() {
                 Écologie
               </h3>
               <p className="text-sm md:text-base text-forest-700 text-center leading-relaxed">
-                Respect de l'environnement et pratiques éco-responsables
+                Respect de l’environnement et pratiques éco-responsables
               </p>
             </div>
             <div className="bg-white rounded-xl md:rounded-2xl p-4 md:p-8 shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">

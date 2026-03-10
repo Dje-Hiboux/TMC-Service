@@ -108,7 +108,7 @@ ${formData.message}
                       <MapPin className="w-6 h-6 text-forest-600" />
                     </div>
                     <div>
-                      <h3 className="font-bold text-forest-900 mb-1">Zone d'intervention</h3>
+                      <h3 className="font-bold text-forest-900 mb-1">Zone d’intervention</h3>
                       <p className="text-forest-700">
                         {siteConfig.zone}
                       </p>

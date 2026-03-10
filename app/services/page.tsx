@@ -6,7 +6,7 @@ import Image from 'next/image';
 
 export const metadata: Metadata = {
   title: 'Services Élagage, Entretien Jardin, VRD Yvelines (78) | Paysagiste',
-  description: 'Services complets en Île-de-France : élagage et abattage d\'arbres, entretien de jardins, création paysagère, terrassement et VRD dans les Yvelines (78) et région parisienne. Devis gratuit.',
+  description: 'Services complets en Île-de-France : élagage et abattage d’arbres, entretien de jardins, création paysagère, terrassement et VRD dans les Yvelines (78) et région parisienne. Devis gratuit.',
 };
 
 const servicesDetails = [
@@ -73,7 +73,7 @@ export default function ServicesPage() {
               </span>
             </h1>
             <p className="text-xl md:text-2xl text-moss-100 leading-relaxed font-medium">
-              TMC Service vous accompagne dans tous vos projets d'espaces verts et d'aménagement extérieur en Île-de-France.
+              TMC Service vous accompagne dans tous vos projets d’espaces verts et d’aménagement extérieur en Île-de-France.
             </p>
           </div>
         </div>
@@ -158,7 +158,7 @@ export default function ServicesPage() {
         </div>
         <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
-            Besoin d'un devis personnalisé ?
+            Besoin d’un devis personnalisé ?
           </h2>
           <p className="text-xl md:text-2xl text-moss-100 mb-10 leading-relaxed">
             Contactez-nous pour discuter de votre projet. Devis gratuit et sans engagement.
