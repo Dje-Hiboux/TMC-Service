@@ -9,6 +9,7 @@ interface ButtonProps {
   className?: string;
   onClick?: () => void;
   type?: 'button' | 'submit' | 'reset';
+  disabled?: boolean;
 }
 
 export function Button({
@@ -18,7 +19,8 @@ export function Button({
   size = 'md',
   className,
   onClick,
-  type = 'button'
+  type = 'button',
+  disabled = false
 }: ButtonProps) {
   const baseStyles = "inline-flex items-center justify-center font-semibold transition-all duration-300 rounded-lg transform hover:scale-105";
 
@@ -38,6 +40,7 @@ export function Button({
     baseStyles,
     variants[variant],
     sizes[size],
+    disabled && "opacity-50 cursor-not-allowed hover:scale-100",
     className
   );
 
@@ -50,7 +53,7 @@ export function Button({
   }
 
   return (
-    <button type={type} onClick={onClick} className={classes}>
+    <button type={type} onClick={onClick} className={classes} disabled={disabled}>
       {children}
     </button>
   );

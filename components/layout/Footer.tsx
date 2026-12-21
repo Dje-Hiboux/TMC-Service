@@ -65,6 +65,10 @@ export function Footer() {
             <span>SIRET: {siteConfig.siret}</span>
             <span>•</span>
             <span>Entreprise assurée et certifiée</span>
+            <span>•</span>
+            <Link href="/mentions-legales" className="hover:text-moss-100 underline transition-colors">
+              Mentions légales et confidentialité
+            </Link>
           </div>
         </div>
       </div>

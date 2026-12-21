@@ -4,10 +4,26 @@ export const siteConfig = {
   tagline: "Taille, Maintenance & Coupe",
   description: "Expert en élagage, abattage, entretien de jardins et aménagement paysager en Ile de France. Intervention rapide, devis gratuit, entreprise assurée.",
   zone: "Région parisienne – Yvelines (78)",
-  phone: "+33 6 25 40 04 91 ",
+  phone: "+33 6 25 40 04 91",
   email: "tmcgeneralservice@gmail.com",
   address: "Yvelines, Île-de-France",
   siret: "929 279 768 000 14",
+
+  // Informations légales affichées sur /mentions-legales.
+  // TODO : remplacer chaque "[À compléter]" avant la mise en ligne.
+  legal: {
+    companyName: "TMC Service",
+    legalForm: "[À compléter : forme juridique, ex. EI, SASU, SARL]",
+    headOffice: "[À compléter : adresse du siège social]",
+    publicationDirector: "[À compléter : nom du responsable de la publication]",
+    vatNumber: "[À compléter : n° de TVA intracommunautaire, ou « TVA non applicable, art. 293 B du CGI »]",
+    host: {
+      name: "Netlify, Inc.",
+      address: "San Francisco, Californie, États-Unis",
+      website: "https://www.netlify.com"
+    },
+    dataRetention: "3 ans à compter de notre dernier échange"
+  },
 
   interventionZone: {
     department: "Yvelines (78)",

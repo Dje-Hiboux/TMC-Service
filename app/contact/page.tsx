@@ -1,45 +1,16 @@
-'use client';
-
-import { useState } from 'react';
-import { Phone, Mail, MapPin, Send } from 'lucide-react';
+import type { Metadata } from 'next';
+import { Phone, Mail, MapPin } from 'lucide-react';
 import { siteConfig } from '@/lib/siteConfig';
-import { Button } from '@/components/ui-custom/Button';
+import { ContactForm } from '@/components/contact/ContactForm';
+
+export const metadata: Metadata = {
+  title: 'Contact et devis gratuit',
+  description:
+    "Demandez votre devis gratuit pour l'élagage, l'abattage, l'entretien de jardin, la création paysagère ou le terrassement dans les Yvelines (78). Réponse sous 24 à 48 h.",
+  alternates: { canonical: '/contact' },
+};
 
 export default function ContactPage() {
-  const [formData, setFormData] = useState({
-    nom: '',
-    telephone: '',
-    email: '',
-    prestation: '',
-    ville: '',
-    message: ''
-  });
-
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-
-    const subject = `Demande de devis - ${formData.prestation}`;
-    const body = `
-Nom: ${formData.nom}
-Téléphone: ${formData.telephone}
-Email: ${formData.email}
-Prestation: ${formData.prestation}
-Ville: ${formData.ville}
-
-Message:
-${formData.message}
-    `.trim();
-
-    window.location.href = `mailto:${siteConfig.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-  };
-
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
-    setFormData({
-      ...formData,
-      [e.target.name]: e.target.value
-    });
-  };
-
   return (
     <>
       <section className="bg-gradient-to-br from-forest-50 via-cream-50 to-moss-50 py-16 md:py-24">
@@ -74,10 +45,10 @@ ${formData.message}
                     <div>
                       <h3 className="font-bold text-forest-900 mb-1">Téléphone</h3>
                       <a
-                        href={`tel:${siteConfig.phone}`}
+                        href={`tel:${siteConfig.phone.replace(/\s/g, '')}`}
                         className="text-lg text-forest-600 hover:text-forest-700"
                       >
-                        {siteConfig.phone}
+                        {siteConfig.phone.trim()}
                       </a>
                       <p className="text-sm text-forest-600 mt-1">
                         Du lundi au vendredi, 8h-18h
@@ -118,124 +89,7 @@ ${formData.message}
               </div>
 
               <div>
-                <div className="bg-cream-50 rounded-xl p-6 md:p-8 border-2 border-cream-200 shadow-lg">
-                  <h2 className="text-2xl font-bold text-forest-900 mb-6">
-                    Demander un devis gratuit
-                  </h2>
-                  <form onSubmit={handleSubmit} className="space-y-5">
-                    <div>
-                      <label htmlFor="nom" className="block text-forest-900 font-medium mb-2">
-                        Nom complet *
-                      </label>
-                      <input
-                        type="text"
-                        id="nom"
-                        name="nom"
-                        required
-                        value={formData.nom}
-                        onChange={handleChange}
-                        className="w-full px-4 py-3 rounded-lg border-2 border-cream-300 focus:border-forest-500 focus:ring-2 focus:ring-forest-200 focus:outline-none transition-colors bg-white"
-                        placeholder="Jean Dupont"
-                      />
-                    </div>
-
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                      <div>
-                        <label htmlFor="telephone" className="block text-forest-900 font-medium mb-2">
-                          Téléphone *
-                        </label>
-                        <input
-                          type="tel"
-                          id="telephone"
-                          name="telephone"
-                          required
-                          value={formData.telephone}
-                          onChange={handleChange}
-                          className="w-full px-4 py-3 rounded-lg border-2 border-cream-300 focus:border-forest-500 focus:ring-2 focus:ring-forest-200 focus:outline-none transition-colors bg-white"
-                          placeholder="06 XX XX XX XX"
-                        />
-                      </div>
-
-                      <div>
-                        <label htmlFor="email" className="block text-forest-900 font-medium mb-2">
-                          Email *
-                        </label>
-                        <input
-                          type="email"
-                          id="email"
-                          name="email"
-                          required
-                          value={formData.email}
-                          onChange={handleChange}
-                          className="w-full px-4 py-3 rounded-lg border-2 border-cream-300 focus:border-forest-500 focus:ring-2 focus:ring-forest-200 focus:outline-none transition-colors bg-white"
-                          placeholder="jean.dupont@email.com"
-                        />
-                      </div>
-                    </div>
-
-                    <div>
-                      <label htmlFor="prestation" className="block text-forest-900 font-medium mb-2">
-                        Prestation souhaitée *
-                      </label>
-                      <select
-                        id="prestation"
-                        name="prestation"
-                        required
-                        value={formData.prestation}
-                        onChange={handleChange}
-                        className="w-full px-4 py-3 rounded-lg border-2 border-cream-300 focus:border-forest-500 focus:ring-2 focus:ring-forest-200 focus:outline-none transition-colors bg-white"
-                      >
-                        <option value="">Sélectionnez une prestation</option>
-                        <option value="Élagage & Abattage">Élagage & Abattage</option>
-                        <option value="Entretien de jardins">Entretien de jardins</option>
-                        <option value="Création paysagère">Création paysagère</option>
-                        <option value="Terrassement & VRD">Terrassement & VRD</option>
-                        <option value="Autre">Autre</option>
-                      </select>
-                    </div>
-
-                    <div>
-                      <label htmlFor="ville" className="block text-forest-900 font-medium mb-2">
-                        Ville *
-                      </label>
-                      <input
-                        type="text"
-                        id="ville"
-                        name="ville"
-                        required
-                        value={formData.ville}
-                        onChange={handleChange}
-                        className="w-full px-4 py-3 rounded-lg border-2 border-cream-300 focus:border-forest-500 focus:ring-2 focus:ring-forest-200 focus:outline-none transition-colors bg-white"
-                        placeholder="Versailles"
-                      />
-                    </div>
-
-                    <div>
-                      <label htmlFor="message" className="block text-forest-900 font-medium mb-2">
-                        Votre message *
-                      </label>
-                      <textarea
-                        id="message"
-                        name="message"
-                        required
-                        rows={5}
-                        value={formData.message}
-                        onChange={handleChange}
-                        className="w-full px-4 py-3 rounded-lg border-2 border-cream-300 focus:border-forest-500 focus:ring-2 focus:ring-forest-200 focus:outline-none resize-none transition-colors bg-white"
-                        placeholder="Décrivez-nous votre projet en quelques mots..."
-                      />
-                    </div>
-
-                    <Button type="submit" variant="primary" size="lg" className="w-full">
-                      <Send className="w-5 h-5 mr-2" />
-                      Envoyer ma demande
-                    </Button>
-
-                    <p className="text-sm text-forest-600 text-center">
-                      * Champs obligatoires
-                    </p>
-                  </form>
-                </div>
+                <ContactForm />
               </div>
             </div>
           </div>
