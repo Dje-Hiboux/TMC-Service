@@ -4,10 +4,10 @@ export function LocalBusinessJsonLd() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': ['LocalBusiness', 'ProfessionalService'],
-    '@id': 'https://tmc-service.fr',
+    '@id': siteConfig.url,
     name: siteConfig.name,
     description: siteConfig.description,
-    url: 'https://tmc-service.fr',
+    url: siteConfig.url,
     telephone: siteConfig.phone,
     email: siteConfig.email,
     address: {
@@ -106,7 +106,7 @@ export function ServiceJsonLd({ service }: { service: string }) {
     },
     availableChannel: {
       '@type': 'ServiceChannel',
-      serviceUrl: 'https://tmc-service.fr/contact',
+      serviceUrl: `${siteConfig.url}/contact`,
       servicePhone: siteConfig.phone
     }
   };

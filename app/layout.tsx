@@ -10,7 +10,7 @@ import { siteConfig } from '@/lib/siteConfig';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://tmc-service.fr'),
+  metadataBase: new URL(siteConfig.url),
   title: {
     default: `${siteConfig.name} - ${siteConfig.slogan}`,
     template: `%s | ${siteConfig.name}`
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'fr_FR',
-    url: 'https://tmc-service.fr',
+    url: siteConfig.url,
     title: `${siteConfig.name} - ${siteConfig.slogan}`,
     description: siteConfig.description,
     siteName: siteConfig.name,

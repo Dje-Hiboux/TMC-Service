@@ -2,6 +2,9 @@ export const siteConfig = {
   name: "TMC Service",
   slogan: "Du sol à la cime",
   tagline: "Taille, Maintenance & Coupe",
+  // Domaine principal : www.tmc-élagage.fr, écrit en punycode pour des URL valides partout
+  // (sitemap, robots.txt, données structurées). Le domaine sans « www » redirige ici.
+  url: "https://www.xn--tmc-lagage-e7a.fr",
   description: "Expert en élagage, abattage, entretien de jardins et aménagement paysager en Ile de France. Intervention rapide, devis gratuit, entreprise assurée.",
   zone: "Région parisienne – Yvelines (78)",
   phone: "+33 6 25 40 04 91",
