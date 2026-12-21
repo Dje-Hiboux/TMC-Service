@@ -67,9 +67,11 @@ export default function MentionsLegalesPage() {
             .
           </p>
           <p>
-            <strong>Données collectées :</strong> via le formulaire de contact, nous recueillons votre nom,
-            numéro de téléphone, adresse email, la prestation souhaitée, la ville du chantier et votre
-            message.
+            <strong>Données collectées :</strong> ce site ne comporte aucun formulaire et ne collecte
+            aucune donnée personnelle lors de votre visite, en dehors des journaux techniques tenus par
+            l&apos;hébergeur. Nous traitons uniquement les informations que vous nous
+            communiquez vous-même par email ou par téléphone (nom, coordonnées, adresse du chantier,
+            description du projet, photos).
           </p>
           <p>
             <strong>Finalité et base légale :</strong> ces données servent uniquement à répondre à votre
@@ -77,10 +79,9 @@ export default function MentionsLegalesPage() {
             du RGPD). Elles ne sont ni revendues, ni utilisées à des fins de prospection publicitaire.
           </p>
           <p>
-            <strong>Destinataires :</strong> les données sont destinées à {legal.companyName}. Pour
-            l&apos;acheminement du formulaire, elles transitent par notre prestataire EmailJS, qui agit en
-            tant que sous-traitant et peut héberger des données hors de l&apos;Union européenne, avec les
-            garanties prévues par le RGPD.
+            <strong>Destinataires :</strong> les données sont destinées à {legal.companyName}. Notre
+            messagerie est hébergée par Google (Gmail), qui peut stocker des données hors de
+            l&apos;Union européenne, avec les garanties prévues par le RGPD.
           </p>
           <p>
             <strong>Durée de conservation :</strong> {legal.dataRetention}, sauf si un contrat est conclu,
@@ -104,9 +105,7 @@ export default function MentionsLegalesPage() {
 
         <Section title="Cookies">
           <p>
-            Ce site n&apos;utilise aucun cookie publicitaire ni outil de mesure d&apos;audience. Seule une
-            donnée technique est enregistrée dans votre navigateur lors de l&apos;envoi du formulaire, afin de
-            limiter les envois répétés.
+            Ce site n&apos;utilise aucun cookie, ni publicitaire, ni de mesure d&apos;audience.
           </p>
         </Section>
       </div>

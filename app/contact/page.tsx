@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { Phone, Mail, MapPin } from 'lucide-react';
 import { siteConfig } from '@/lib/siteConfig';
-import { ContactForm } from '@/components/contact/ContactForm';
+import { EmailQuoteCard } from '@/components/contact/EmailQuoteCard';
 
 export const metadata: Metadata = {
   title: 'Contact et devis gratuit',
@@ -89,7 +89,7 @@ export default function ContactPage() {
               </div>
 
               <div>
-                <ContactForm />
+                <EmailQuoteCard />
               </div>
             </div>
           </div>
