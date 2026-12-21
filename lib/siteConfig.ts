@@ -10,13 +10,8 @@ export const siteConfig = {
   siret: "929 279 768 000 14",
 
   // Informations légales affichées sur /mentions-legales.
-  // TODO : remplacer chaque "[À compléter]" avant la mise en ligne.
   legal: {
     companyName: "TMC Service",
-    legalForm: "[À compléter : forme juridique, ex. EI, SASU, SARL]",
-    headOffice: "[À compléter : adresse du siège social]",
-    publicationDirector: "[À compléter : nom du responsable de la publication]",
-    vatNumber: "[À compléter : n° de TVA intracommunautaire, ou « TVA non applicable, art. 293 B du CGI »]",
     host: {
       name: "Netlify, Inc.",
       address: "San Francisco, Californie, États-Unis",

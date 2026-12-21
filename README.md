@@ -112,7 +112,7 @@ Le formulaire (`components/contact/ContactForm.tsx`) envoie les demandes via [Em
 
 Protections anti-spam intégrées : champ piège invisible, délai minimal de remplissage, blocage des navigateurs automatisés et limitation à un envoi toutes les 30 secondes.
 
-Avant la mise en ligne, complétez les champs `[À compléter]` de `siteConfig.legal` (`lib/siteConfig.ts`), affichés sur la page `/mentions-legales`.
+Les informations de la page `/mentions-legales` proviennent de `siteConfig.legal` (`lib/siteConfig.ts`).
 
 ## 📱 SEO & Performance
 

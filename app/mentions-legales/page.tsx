@@ -29,10 +29,8 @@ export default function MentionsLegalesPage() {
         <Section title="Éditeur du site">
           <ul className="space-y-1">
             <li>Raison sociale : {legal.companyName}</li>
-            <li>Forme juridique : {legal.legalForm}</li>
             <li>SIRET : {siteConfig.siret}</li>
-            <li>TVA : {legal.vatNumber}</li>
-            <li>Siège social : {legal.headOffice}</li>
+            <li>Localisation : {siteConfig.address}</li>
             <li>Téléphone : {siteConfig.phone}</li>
             <li>
               Email :{' '}
@@ -40,7 +38,6 @@ export default function MentionsLegalesPage() {
                 {siteConfig.email}
               </a>
             </li>
-            <li>Responsable de la publication : {legal.publicationDirector}</li>
           </ul>
         </Section>
 
