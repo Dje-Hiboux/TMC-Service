@@ -13,9 +13,9 @@ export const siteConfig = {
   legal: {
     companyName: "TMC Service",
     host: {
-      name: "Netlify, Inc.",
-      address: "San Francisco, Californie, États-Unis",
-      website: "https://www.netlify.com"
+      name: "Vercel Inc.",
+      address: "440 N Barranca Ave #4133, Covina, CA 91723, États-Unis",
+      website: "https://vercel.com"
     },
     dataRetention: "3 ans à compter de notre dernier échange"
   },

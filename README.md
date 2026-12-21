@@ -57,24 +57,11 @@ npm start
 
 ## 🌐 Déploiement
 
-### OVH / Hébergement classique
+### Vercel
 
-1. Build le projet :
-```bash
-npm run build
-```
+Le site est hébergé sur Vercel (projet de l'équipe « TMC GENERAL SERVICES »). Chaque push sur `main` déclenche un déploiement en production.
 
-2. Déployer les fichiers suivants :
-   - `.next/` (dossier de build)
-   - `public/`
-   - `package.json`
-   - `next.config.js`
-
-3. Sur le serveur, installer les dépendances et démarrer :
-```bash
-npm install --production
-npm start
-```
+En offre Hobby avec un dépôt privé, Vercel ne déploie que les commits dont l'auteur est le propriétaire du compte. Sinon, le déploiement est bloqué : lancez-le depuis le tableau de bord (*Deployments → Create Deployment*, branche `main`).
 
 ### Variables d'environnement
 
@@ -83,7 +70,7 @@ Copier `.env.example` vers `.env` et configurer :
 - `NEXT_PUBLIC_PHONE`: Numéro de téléphone
 - `NEXT_PUBLIC_EMAIL`: Email de contact
 
-Les variables `NEXT_PUBLIC_*` sont intégrées **au moment du build**. Sur Netlify, ajoutez-les dans *Site configuration → Environment variables*, puis relancez un déploiement.
+Les variables `NEXT_PUBLIC_*` sont intégrées **au moment du build**. Sur Vercel, ajoutez-les dans *Settings → Environment Variables*, puis relancez un déploiement.
 
 ## ✉️ Demande de devis
 
