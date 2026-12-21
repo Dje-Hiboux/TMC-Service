@@ -1,75 +1,26 @@
 import { MetadataRoute } from 'next';
 import { siteConfig } from '@/lib/siteConfig';
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = siteConfig.url;
+// N'ajouter ici que des pages qui existent dans app/ : une URL en 404 dans le
+// sitemap est signalée comme erreur par la Google Search Console.
+const pages: Array<{
+  path: string;
+  changeFrequency: MetadataRoute.Sitemap[number]['changeFrequency'];
+  priority: number;
+}> = [
+  { path: '', changeFrequency: 'weekly', priority: 1 },
+  { path: '/services', changeFrequency: 'monthly', priority: 0.9 },
+  { path: '/contact', changeFrequency: 'monthly', priority: 0.9 },
+  { path: '/mentions-legales', changeFrequency: 'yearly', priority: 0.2 },
+];
 
-  return [
-    {
-      url: baseUrl,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 1,
-    },
-    {
-      url: `${baseUrl}/services`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/services/elagage-abattage`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/services/entretien-jardins`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/services/creation-paysagere`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/services/terrassement-vrd`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/realisations`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/zone-intervention`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/a-propos`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.6,
-    },
-    {
-      url: `${baseUrl}/contact`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/mentions-legales`,
-      lastModified: new Date(),
-      changeFrequency: 'yearly',
-      priority: 0.2,
-    },
-  ];
+export default function sitemap(): MetadataRoute.Sitemap {
+  const lastModified = new Date();
+
+  return pages.map(({ path, changeFrequency, priority }) => ({
+    url: `${siteConfig.url}${path}`,
+    lastModified,
+    changeFrequency,
+    priority,
+  }));
 }
